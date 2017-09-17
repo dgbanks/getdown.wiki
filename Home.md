@@ -4,7 +4,7 @@ Welcome to the getdown wiki!
 
 * MVP List
 * Wireframes
-* Component Hierarchy
+* [Component Hierarchy](https://github.com/dgbanks/getdown/wiki/Component-Hierarchy)
 * Sample State
 * Routes
 * Schema
