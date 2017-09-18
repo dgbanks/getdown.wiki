@@ -9,9 +9,10 @@
 |rsvp_id | integer | |
 
 ##groups
+
 |column|datatype|details|
 |------|--------|-------|
-|id| integer| |
+| id| integer| |
 |name | string | |
 |description | text| |
 |category| string | |
