@@ -1,5 +1,6 @@
 ## users
 |column|datatype|details|
 |------|--------|-------|
-| id . |integer | .     |
-|username|string| .  |
+| id |integer |  |
+|username|string|  |
+|interests| array | |
