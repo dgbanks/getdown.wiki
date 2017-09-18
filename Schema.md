@@ -26,3 +26,6 @@
 |id| integer | |
 |name| string ||
 |description | text ||
+|group_id | integer| |
+|attendees| array| |
+
