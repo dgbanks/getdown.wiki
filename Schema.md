@@ -8,8 +8,8 @@
 |group_id | integer | |
 |rsvp_id | integer | |
 
-##groups
 
+##groups
 |column|datatype|details|
 |------|--------|-------|
 | id| integer| |
