@@ -20,3 +20,9 @@
 |members| array| |
 |event_id| integer| |
 
+## events
+|column|datatype| details|
+|------|--------|--------|
+|id| integer | |
+|name| string ||
+|description | text ||
