@@ -16,6 +16,7 @@
   * search form
   * upcoming
   * sidebar
+  *
 * group
   * masthead
   * upcoming
