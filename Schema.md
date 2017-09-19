@@ -15,19 +15,36 @@
 |column|datatype|details|
 |------|--------|-------|
 | id| integer| not null, primary key |
+|organizer_id|integer|not null, indexed, foreign key|
 |name | string |not null, unique |
 |description | text| not null|
-|category| string | |
-|membership_id | integer| |
-|members| array| |
-|event_id| integer| |
+|category| string |not null |
+|location|string|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 ## events
 |column|datatype| details|
 |------|--------|--------|
-|id| integer | |
-|name| string ||
-|description | text ||
-|group_id | integer| |
-|attendees| array| |
+|id| integer |not null, primary key |
+|group_id | integer| not null, indexed, foreign key|
+|name| string | not null|
+|description | text |not null|
+|location | text |not null|
+|date | date |not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
+## memberships
+|column|datatype|details|
+|------|--------|-------|
+|id|integer|not null, indexed, primary key|
+|user_id|integer|not null, foreign key|
+|group_id|integer|not null, foreign key|
+
+## rsvps
+|column|datatype|details|
+|------|--------|-------|
+|id|integer|not null, indexed, primary key|
+|user_id|integer|not null, foreign key|
+|event_id|integer|not null, foreign key|
