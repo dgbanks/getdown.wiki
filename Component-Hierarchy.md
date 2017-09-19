@@ -1,3 +1,3 @@
 ## Component Hierarchy
 * getdown
-** navbar
+  * navbar
