@@ -54,3 +54,17 @@
 |------|--------|-------|
 |id|integer|not null, indexed, primary key|
 |interest|string|not null|
+
+## user_interests (joins table)
+|column|datatype|details|
+|------|--------|-------|
+|id|integer|not null, indexed, primary key|
+|user_id|string|not null, foreign key|
+|interest_id|string|not null, foreign key|
+
+## group_categories (joins table)
+|column|datatype|details|
+|------|--------|-------|
+|id|integer|not null, indexed, primary key|
+|group_id|string|not null, foreign key|
+|interest_id|string|not null, foreign key|
