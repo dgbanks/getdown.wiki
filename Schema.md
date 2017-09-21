@@ -35,16 +35,22 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-## memberships
+## memberships (joins table)
 |column|datatype|details|
 |------|--------|-------|
 |id|integer|not null, indexed, primary key|
 |user_id|integer|not null, foreign key|
 |group_id|integer|not null, foreign key|
 
-## rsvps
+## rsvps (joins table)
 |column|datatype|details|
 |------|--------|-------|
 |id|integer|not null, indexed, primary key|
 |user_id|integer|not null, foreign key|
 |event_id|integer|not null, foreign key|
+
+## interests
+|column|datatype|details|
+|------|--------|-------|
+|id|integer|not null, indexed, primary key|
+|interest|string|not null|
